@@ -15,7 +15,7 @@ public class ModCreativeTabs {
     public static RegistryEntry<CreativeModeTab> MAIN;
 
     static {
-        MAIN = RegistryEntry.creativeModeTab(ModUtils.makeId("bright"), builder -> {
+        MAIN = RegistryEntry.creativeModeTab(ModUtils.makeId("lpsm_bright"), builder -> {
             builder.icon(() -> new ItemStack(Items.LIGHT));
             builder.title(Component.translatable("itemGroup."+ Constants.MOD_ID));
             builder.displayItems((params, output) -> {

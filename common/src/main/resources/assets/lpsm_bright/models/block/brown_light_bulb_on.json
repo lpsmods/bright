@@ -1,0 +1,7 @@
+{
+	"parent": "lpsm_bright:block/template_light_bulb",
+	"textures": {
+		"base": "minecraft:block/brown_concrete",
+		"light": "lpsm_bright:block/light/brown_light_lit"
+	}
+}

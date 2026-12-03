@@ -1,0 +1,7 @@
+{
+	"parent": "lpsm_bright:block/template_ceiling_light",
+	"textures": {
+		"base": "minecraft:block/black_concrete",
+		"light": "lpsm_bright:block/light/black_light_lit"
+	}
+}

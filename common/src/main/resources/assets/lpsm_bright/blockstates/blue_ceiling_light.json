@@ -1,0 +1,10 @@
+{
+    "variants": {
+      "lit=false": {
+        "model": "lpsm_bright:block/blue_ceiling_light"
+      },
+      "lit=true": {
+        "model": "lpsm_bright:block/blue_ceiling_light_on"
+      }
+    }
+  }

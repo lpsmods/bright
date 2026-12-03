@@ -1,0 +1,20 @@
+{
+  "values": [
+    "lpsm_bright:white_light_bulb",
+    "lpsm_bright:orange_light_bulb",
+    "lpsm_bright:magenta_light_bulb",
+    "lpsm_bright:light_blue_light_bulb",
+    "lpsm_bright:yellow_light_bulb",
+    "lpsm_bright:lime_light_bulb",
+    "lpsm_bright:pink_light_bulb",
+    "lpsm_bright:gray_light_bulb",
+    "lpsm_bright:light_gray_light_bulb",
+    "lpsm_bright:cyan_light_bulb",
+    "lpsm_bright:purple_light_bulb",
+    "lpsm_bright:blue_light_bulb",
+    "lpsm_bright:brown_light_bulb",
+    "lpsm_bright:green_light_bulb",
+    "lpsm_bright:red_light_bulb",
+    "lpsm_bright:black_light_bulb"
+  ]
+}

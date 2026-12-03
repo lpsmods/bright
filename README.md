@@ -4,17 +4,10 @@ Bright!! The only light mod that you'll ever need! Bright Includes 5 unique ligh
 
 ## Mod Data
 
-| Key       | Value    |
-|-----------|----------|
-| namespace | `bright` |
-| slug      | `bright` |
-
-## Editions
-
-- Bedrock
-- Fabric
-- Forge
-- NeoForge
+| Key       | Value         |
+|-----------|---------------|
+| namespace | `lpsm_bright` |
+| slug      | `bright`      |
 
 ## LINKS
 

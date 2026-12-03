@@ -1,0 +1,7 @@
+{
+	"parent": "lpsm_bright:block/template_light_fixture",
+	"textures": {
+		"base": "minecraft:block/white_concrete",
+		"light": "lpsm_bright:block/light/white_light"
+	}
+}
