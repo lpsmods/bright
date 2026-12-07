@@ -4,6 +4,9 @@ import dev.lpsmods.bright.core.ModBlocks;
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
 import net.minecraft.client.renderer.RenderType;
 
+/**
+ * Author: legopitstop
+ */
 public class ClientBrightMod {
     public static void init() {
         ItemBlockRenderTypes.setRenderLayer(ModBlocks.COPPER_CANDLE_STICK.get(), RenderType.cutout());

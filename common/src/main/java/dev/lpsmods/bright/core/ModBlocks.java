@@ -3,20 +3,18 @@ package dev.lpsmods.bright.core;
 import com.mrcrayfish.framework.api.registry.RegistryContainer;
 import com.mrcrayfish.framework.api.registry.RegistryEntry;
 import dev.lpsmods.bright.block.*;
-import dev.lpsmods.bright.platform.Services;
-import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.DyeColor;
-import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 
-import java.util.function.Function;
 import java.util.function.ToIntFunction;
 
+/**
+ * Author: legopitstop
+ */
 @RegistryContainer
 public class ModBlocks {
     public static final RegistryEntry<CandleStickBlock> COPPER_CANDLE_STICK;
@@ -170,23 +168,23 @@ public class ModBlocks {
     public static final RegistryEntry<LightFixtureBlock> BLACK_LIGHT_FIXTURE;
 
     private static RegistryEntry<CandleStickBlock> createCandleStick(String name, DyeColor mapcolor) {
-        return RegistryEntry.blockWithItem(ModUtils.makeId(name), () -> new CandleStickBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.CANDLE)));
+        return RegistryEntry.blockWithItem(ModUtils.id(name), () -> new CandleStickBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.CANDLE)));
     }
 
     private static RegistryEntry<CeilingLightBlock> createCeilingLight(String name, DyeColor mapcolor) {
-        return RegistryEntry.blockWithItem(ModUtils.makeId(name), () -> new CeilingLightBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.GLASS)));
+        return RegistryEntry.blockWithItem(ModUtils.id(name), () -> new CeilingLightBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.GLASS)));
     }
 
     private static RegistryEntry<FloorLightBlock> createFloorLight(String name, DyeColor mapcolor) {
-        return RegistryEntry.blockWithItem(ModUtils.makeId(name), () -> new FloorLightBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.GLASS)));
+        return RegistryEntry.blockWithItem(ModUtils.id(name), () -> new FloorLightBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.GLASS)));
     }
 
     private static RegistryEntry<LightBulbBlock> createLightBulb(String name, DyeColor mapcolor) {
-        return RegistryEntry.blockWithItem(ModUtils.makeId(name), () -> new LightBulbBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.GLASS)));
+        return RegistryEntry.blockWithItem(ModUtils.id(name), () -> new LightBulbBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.GLASS)));
     }
 
     private static RegistryEntry<LightFixtureBlock> createLightFixture(String name, DyeColor mapcolor) {
-        return RegistryEntry.blockWithItem(ModUtils.makeId(name), () -> new LightFixtureBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.GLASS)));
+        return RegistryEntry.blockWithItem(ModUtils.id(name), () -> new LightFixtureBlock(BlockBehaviour.Properties.of().mapColor(mapcolor).lightLevel(litBlockEmission(15)).instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.GLASS)));
     }
 
     private static ToIntFunction<BlockState> litBlockEmission(int lightValue) {

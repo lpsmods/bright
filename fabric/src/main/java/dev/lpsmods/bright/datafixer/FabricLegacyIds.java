@@ -3,6 +3,9 @@ package dev.lpsmods.bright.datafixer;
 import net.fabricmc.fabric.api.event.registry.FabricRegistry;
 import net.minecraft.core.registries.BuiltInRegistries;
 
+/**
+ * Author: legopitstop
+ */
 public class FabricLegacyIds {
     private FabricLegacyIds() {}
 

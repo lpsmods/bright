@@ -29,6 +29,9 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.Nullable;
 
+/**
+ * Author: legopitstop
+ */
 public abstract class AbstractCandleStickBlock extends Block {
     public static final BooleanProperty LIT = BlockStateProperties.LIT;
 

@@ -5,6 +5,9 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 
+/**
+ * Author: legopitstop
+ */
 public class ModTags {
     public static class Blocks {
         public static final TagKey<Block> CANDLE_STICKS;
@@ -14,7 +17,7 @@ public class ModTags {
         public static final TagKey<Block> LIGHT_FIXTURES;
 
         private static TagKey<Block> tag(String name) {
-            return TagKey.create(Registries.BLOCK, ModUtils.makeId(name));
+            return TagKey.create(Registries.BLOCK, ModUtils.id(name));
         }
 
         static {
@@ -30,7 +33,7 @@ public class ModTags {
         public static final TagKey<Item> IGNITERS;
 
         private static TagKey<Item> tag(String name) {
-            return TagKey.create(Registries.ITEM, ModUtils.makeId(name));
+            return TagKey.create(Registries.ITEM, ModUtils.id(name));
         }
         static {
             IGNITERS = tag("igniters");

@@ -5,6 +5,9 @@ import dev.lpsmods.bright.platform.services.IPlatformHelper;
 
 import java.util.ServiceLoader;
 
+/**
+ * Author: legopitstop
+ */
 public class Services {
     public static final IPlatformHelper PLATFORM = load(IPlatformHelper.class);
     public static <T> T load(Class<T> clazz) {

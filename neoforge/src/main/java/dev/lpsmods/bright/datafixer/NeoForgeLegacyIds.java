@@ -4,6 +4,9 @@ import dev.lpsmods.bright.Constants;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
+/**
+ * Author: legopitstop
+ */
 public class NeoForgeLegacyIds {
     public static void registerLegacyAliases(IEventBus eventBus) {
         var blocks = DeferredRegister.createBlocks(Constants.MOD_ID);

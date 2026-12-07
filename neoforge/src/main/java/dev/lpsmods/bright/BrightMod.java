@@ -12,6 +12,9 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 
 import java.util.concurrent.CompletableFuture;
 
+/**
+ * Author: legopitstop
+ */
 @Mod(Constants.MOD_ID)
 public class BrightMod {
 

@@ -5,8 +5,8 @@ import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLLoader;
 
 /**
- * <a href="https://docs.neoforged.net/docs/gettingstarted/">NeoForge Documentation</a>
- * */
+ * Author: legopitstop
+ */
 public class NeoForgePlatformHelper implements IPlatformHelper {
 
     @Override

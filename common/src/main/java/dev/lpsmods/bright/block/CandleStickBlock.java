@@ -35,6 +35,9 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jetbrains.annotations.Nullable;
 
+/**
+ * Author: legopitstop
+ */
 public class CandleStickBlock extends AbstractCandleStickBlock implements SimpleWaterloggedBlock {
     public static final MapCodec<CandleStickBlock> CODEC = simpleCodec(CandleStickBlock::new);
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;

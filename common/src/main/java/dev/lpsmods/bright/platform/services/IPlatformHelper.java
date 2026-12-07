@@ -6,6 +6,9 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.function.Function;
 
+/**
+ * Author: legopitstop
+ */
 public interface IPlatformHelper {
 
     /**

@@ -12,6 +12,9 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import org.jetbrains.annotations.Nullable;
 
+/**
+ * Author: legopitstop
+ */
 public abstract class AbstractLightBlock extends Block {
     public static final BooleanProperty LIT;
 
