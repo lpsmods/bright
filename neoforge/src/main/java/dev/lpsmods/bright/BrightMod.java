@@ -1,6 +1,7 @@
 package dev.lpsmods.bright;
 
 
+import dev.lpsmods.bright.datafixer.NeoForgeLegacyIds;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
@@ -17,6 +18,7 @@ public class BrightMod {
     public BrightMod(IEventBus bus) {
         bus.addListener(this::onGatherData);
         bus.addListener(this::onClientSetup);
+        NeoForgeLegacyIds.registerLegacyAliases(bus);
     }
 
     private void onClientSetup(final FMLClientSetupEvent event) {
