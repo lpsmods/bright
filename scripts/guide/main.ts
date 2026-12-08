@@ -1,4 +1,4 @@
-import { Pages } from "@lpsmods/mc-utils";
+import { Pages } from "@lpsmods/mc-common";
 
 export const pages: Pages = {
   home: {
