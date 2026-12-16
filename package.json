@@ -2,6 +2,7 @@
   "name": "bright",
   "private": true,
   "devDependencies": {
+    "@lpsmods/mc-build": "^0.0.1",
     "@minecraft/core-build-tasks": "^5.3.1",
     "@types/pako": "^2.0.4",
     "@typescript-eslint/eslint-plugin": "^8.40.0",
@@ -27,5 +28,9 @@
     "@minecraft/server-ui": "^2.0.0",
     "@minecraft/vanilla-data": "^1.21.101",
     "pako": "^2.1.0"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "esbuild@0.27.7": true
   }
 }
